@@ -898,6 +898,10 @@ components \citep{lindquistModularPreprocessingPipelines2019}.
 
 see \citet{tanabeComparisonDetrendingMethods2002}
 
+Wavelet analysis is supposedly better for dealing with scale-invariance
+because it deals better with MRI trends without the need for detrending
+(?) see \citep{ciuciuScalefreeMultifractalTime2012} for a discussion
+
 \section{Hurst Reviews}\label{hurst-reviews}
 
 \subsection{Table}\label{table}
@@ -919,7 +923,8 @@ TR = repition time; MLWD = maximum likelihood wavelet;
 PSD\textsubscript{Welch} = power spectral density Welch method; DMN =
 default mode network; DFA = detrended fluctuation analysis; DA =
 dispersional analysis; SWV = scaled window variance; RS = rescaled
-range; LW = local Whittle;}\label{tbl-fmrihurst}\tabularnewline
+range; LW = local Whittle; HC = Health
+control;}\label{tbl-fmrihurst}\tabularnewline
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Study
@@ -959,106 +964,120 @@ Results
 \bottomrule\noalign{}
 \endlastfoot
 Akhrif et al.~(2018) \citep{akhrifFractalAnalysisBOLD2018} & 103 & 19-28
-& AFA & task: 425, resting: 350 & 2 & impulsivity: \(\downarrow\) \\
+& AFA & task: 425, resting: 350 & 2 & \(\uparrow\) impulsivity:
+\(\downarrow\) \\
 Barnes et al.~(2009) \citep{barnesEndogenousHumanBrain2009} & 14 & 21-29
-& MLW & 2048 & 1.1 & cognitive effort: \(\downarrow\) H \\
+& MLW & 2048 & 1.1 & \(\uparrow\) cognitive effort: \(\downarrow\) H \\
 Campbell et al.~(2015) \citep{campbellFractalBasedAnalysisFMRI2022} & 72
-& mean 29 & PSD\textsubscript{Welch} & 900 & 1 & movie-watching:
+& mean 29 & PSD\textsubscript{Welch} & 900 & 1 & movie-watching vs rest:
 \(\uparrow\) H in visual, somatosensory, and dorsal attention;
 \(\downarrow\) frontoparietal and DMN \\
 Churchill et al.~(2015) \citep{churchillScalefreeBrainDynamics2015} & 97
 (28 chemo; 37 radiation; 32 HC) & n/a & DFA, Wavelet & 285 & 1.5 &
-worry: \(\downarrow\) H \\
+\(\uparrow\) worry: \(\downarrow\) H \\
 Churchill et al.~(2016) \citep{churchillSuppressionScalefreeFMRI2016} &
 three datasets (98): 19; 49; 30 & 20-82 & DFA, PSD\textsubscript{Welch}
-& \(\sim\) 300 & 2 & age, task novelty and difficulty: \(\downarrow\)
-H \\
+& \(\sim\) 300 & 2 & \(\uparrow\) age, task novelty and difficulty:
+\(\downarrow\) H \\
+Ciuciu et al.~(2012) \citep{ciuciuScalefreeMultifractalTime2012} & 12 &
+19-30 & PSD\textsubscript{Welch} and Wavelet & 820 & 1.5 & task vs rest:
+\(\downarrow\) H and \(\downarrow\) multifractality; multifractal better
+distinguishes cortical from non-cortical \\
 Ciuciu et al.~(2014) \citep{ciuciuInterplayFunctionalConnectivity2014} &
 17 & 18-27 & Wavelet & 194 & 2.16 & networks \\
 Dona et al.~(2017) \citep{donaTemporalFractalAnalysis2017} & 71 (56 ASD;
-15 HC) & mean 13 & PSD, DA, SWV & 300 & 2 & ASD: \(\uparrow\) H \\
+15 HC) & mean 13 & PSD, DA, SWV & 300 & 2 & \(\uparrow\) ASD:
+\(\uparrow\) H \\
 Dona et al.~(2017) \citep{donaFractalAnalysisBrain2017} & 110 (55 mTBI;
-55 HC) & mean 13 & PSD, DA, SWV & 180 & 2 & mTBI: \(\uparrow\) H \\
+55 HC) & mean 13 & PSD, DA, SWV & 180 & 2 & \(\uparrow\) mTBI:
+\(\uparrow\) H \\
 Dong et al.~(2018) \citep{dongHurstExponentAnalysis2018} & 116 & 19-85 &
-RS & 260 & 2.5 & age: \(\uparrow\) H frontal and parietal lobe;
-\(\downarrow\) H insula, limbic, occipital, temporal lobes \\
+RS & 260 & 2.5 & \(\uparrow\) age: \(\uparrow\) H frontal and parietal
+lobe; \(\downarrow\) H insula, limbic, occipital, temporal lobes \\
 Drayne et al.~(2024) \citep{drayneLongrangeTemporalCorrelation2024} & 98
-& preterm & PSD\textsubscript{Welch} & 100 & 3 & preterm: \(\downarrow\)
-H; differentiates networks \\
+& preterm & PSD\textsubscript{Welch} & 100 & 3 & born preterm:
+\(\downarrow\) H; differentiates networks \\
 Erbil et al.~(2025) \citep{erbilScaleFreeDynamicsRestingState2025} & 7 &
 21-28 & Wavelet & 1,000; 1,000, 3,000 & 1; 0.6; 0.2 & microstates \\
 Gao et al.~(2018) \citep{gaoTemporalDynamicsSpontaneous2018} & 110 &
-mean 21 & PSD, Wavelet & 232 & 2 & reappraisal scores: \(\downarrow\)
-H \\
+mean 21 & PSD, Wavelet & 232 & 2 & \(\uparrow\) reappraisal scores:
+\(\downarrow\) H \\
 Gao et al.~(2023) \citep{gaoTemporalDynamicPatterns2023} & 195 (100; 95)
-& 18-28 & Wavelet & ? & 2 & rumination: \(\uparrow\) H \\
+& 18-28 & Wavelet & ? & 2 & \(\uparrow\) rumination: \(\uparrow\) H \\
 Gentili et al.~(2017) \citep{gentiliNotOneMetric2017} & 31 & mean 25 &
-Wavelet & 512 & 1.64 & neuroticism: \(\downarrow\) \\
+Wavelet & 512 & 1.64 & \(\uparrow\) neuroticism: \(\downarrow\) \\
 Gentili et al.~(2015) \citep{gentiliPronenessSocialAnxiety2015} & 36 &
-mean 27 & Wavelet & 450 & 2 & social anxiety: \(\uparrow\) H \\
+mean 27 & Wavelet & 450 & 2 & \(\uparrow\) social anxiety: \(\uparrow\)
+H \\
 Guan et al.~(2024) \citep{guanMultifractalDynamicChanges2025} & 31 HC
 and 31 ADHD; 34 HC and 34 BP; 42 HC and 42 SCHZ & 21-50 & multifractal
-DFA & 160 & 1.9 & ADHD, BP, SZ: multifractal reduction in bell-shaped
-asymmetry \\
+DFA & 160 & 1.9 & ADHD, BP, SZ vs HC: multifractal reduction in
+bell-shaped asymmetry \\
+Guan et al.~(2025) \citep{guanFractalComplexitySpontaneous2025} & 9 + 74
+& mean 26.7 \(\pm\) 7.45 & multifractal DFA & 930; 428; 120 & 0.645;
+1.4; 2.5 & relationship between nonlinear dynamic characteristics and
+parameters of rs-fMRI \\
 He et al.~(2011) \citep{heScaleFreePropertiesFunctional2011} & 17 &
-18-27 & DFA, PSD & 194 & 2.16 & task: \(\downarrow\) H; differentiates
-networks; brain glucose metabolism and neurovascular coupling \\
+18-27 & DFA, PSD & 194 & 2.16 & task vs rest: \(\downarrow\) H;
+differentiates networks; brain glucose metabolism and neurovascular
+coupling \\
 Jager et al.~(2023) \citep{jagerDecreasedLongrangeTemporal2024} & 40 (20
-task; 20 no task) & 20-32 & DFA & 512 & 1.13 & motor sequence learning:
-\(\downarrow\) H \\
+task; 20 no task) & 20-32 & DFA & 512 & 1.13 & \(\uparrow\) motor
+sequence learning: \(\downarrow\) H \\
 Lai et al.~(2010) \citep{laiShiftRandomnessBrain2010} & 63 (33 ASD; 3-
-HC) & n/a & Wavelet & 512 & 1.3 & ASD: \(\downarrow\) H \\
+HC) & n/a & Wavelet & 512 & 1.3 & ASD vs HC: \(\downarrow\) H \\
 Lei et al.~(2013) \citep{leiExtraversionEncodedScalefree2013} & 17 &
-18-29 & Wavelet & 200 & 1.5 & extroversion: \(\downarrow\) H in DMN \\
+18-29 & Wavelet & 200 & 1.5 & \(\uparrow\) extroversion: \(\downarrow\)
+H in DMN \\
 Lei et al.~(2021) \citep{leiFadedCriticalDynamics2021} & 75 (16 HMMD; 34
-IMMD; 25 HC) & mean \(\sim\) 41 & RS & 240 & 2 & moyamoya disease:
+IMMD; 25 HC) & mean \(\sim\) 41 & RS & 240 & 2 & moyamoya disease vs HC:
 \(\downarrow\) H \\
 Linke et al.~(2024) \citep{linkeAlteredDevelopmentHurst2024} & 83 &
-1.5-5 & WML & 400 & 0.8 & age of children ASD: \(\downarrow\) H in
-vmPFC \\
+1.5-5 & WML & 400 & 0.8 & \(\uparrow\) age of children ASD:
+\(\downarrow\) H in vmPFC \\
 Maxim et al.~(2005) \citep{maximFractionalGaussianNoise2005} & 21 & n/a
-& LW, Wornell, MLW & 150 & 2 & AD: \(\uparrow\) H \\
+& LW, Wornell, MLW & 150 & 2 & AD vs HC: \(\uparrow\) H \\
 Mella et al.~(2024) \citep{mellaTemporalComplexityBOLDsignal2024} & 716
-& preterm & PSD\textsubscript{Welch} & 2,300 & 0.392 & preterm:
+& preterm & PSD\textsubscript{Welch} & 2,300 & 0.392 & born preterm:
 \(\downarrow\) H; H starts \textless{} 0.5 at preterm age ;
 differentiates networks \\
 Omidvarnia et al.~(2021)
 \citep{omidvarniaAssessmentTemporalComplexity2021} & 100 & 22-35 & PSD,
-DFA & min 250 & 0.72 & cognitive load: \(\downarrow\) H; H and
-entropy-based complexity highly correlated; H highest in frontoparietal
-network and default mode network \\
+DFA & min 250 & 0.72 & \(\uparrow\) cognitive load: \(\downarrow\) H; H
+and entropy-based complexity highly correlated; H highest in
+frontoparietal network and default mode network \\
 Rubin et al.~(2013) \citep{rubinOptimizingComplexityMeasures2013} & 22 &
 ? & Many & ? & ? & HFFT and PSD\textsubscript{Welch} outperform other
 methods \\
 Sokunbi et al.~(2014) \citep{sokunbiNonlinearComplexityAnalysis2014} &
-29 (13 SZ; 16 HC) & ? & DA, DFA & ? & ? & SZ: \(\downarrow\) H \\
+29 (13 SZ; 16 HC) & ? & DA, DFA & ? & ? & SZ vs HC: \(\downarrow\) H \\
 Suckling et al.~(2008) \citep{sucklingEndogenousMultifractalBrain2008} &
 22 (11 old; 11 young) & 22 and 65 & MLW & 512 & 1.1 & multifractal
 reanalysis of \citep{winkAgeCholinergicEffects2006} \\
-Tetereva et al.~(2020) & 23 & mean 23.9 & DFA & 300 & 2 & fear:
-\(\downarrow\) H then \(\uparrow\) H \\
+Tetereva et al.~(2020) & 23 & mean 23.9 & DFA & 300 & 2 & \(\uparrow\)
+fear: \(\downarrow\) H then \(\uparrow\) H \\
 Usc\v atescu et al.~(2023)
 \citep{uscatescuUsingExcitationInhibition2022} & 124 (55 TD; 30 AT; 39
-SZ) & ? & Wavelet & 947? & 0.475 & ASD and SZ: \(\downarrow\) H \\
+SZ) & ? & Wavelet & 947? & 0.475 & ASD and SZ vs HC: \(\downarrow\) H \\
 Varley et al.~(2020) \citep{varleyFractalDimensionCortical2020} & 33 (15
-HC; 10 min conscious; 8 veg) & ? & HFD & ? & ? & Lower consciousness:
-\(\downarrow\) H \\
+HC; 10 min conscious; 8 veg) & ? & HFD & ? & ? & \(\downarrow\)
+consciousness: \(\downarrow\) H \\
 von Wegner et al.~(2018)
 \citep{vonwegnerMutualInformationIdentifies2018} & ? & ? & Wavelet, DFA
 & 1500 & 2.08 & multiscale variance effects produce Hurst phenomena
 without long-range dependence \\
 Warsi et al.~(2012) \citep{warsiCorrelatingBrainBlood2012} & 46 (33 AD;
-13 HC) & ? & PSD, RD & 2,400 & 0.25 & AD: \(\uparrow\) H \\
+13 HC) & ? & PSD, RD & 2,400 & 0.25 & AD vs HC: \(\uparrow\) H \\
 Weber et al.~(2014) \citep{weberPreliminaryStudyEffects2014} & 14 &
-22-38 & Wavelet & 512 & 2 & acute alcohol intoxication: mix of
+22-38 & Wavelet & 512 & 2 & acute alcohol intoxication vs sober: mix of
 \(uparrow\) and \(downarrow\) H \\
 Wink et al.~(2006) \citep{winkAgeCholinergicEffects2006} & 22 (11 old;
-11 young) & 22 and 65 & MLW & 512 & 1.1 & age: \(\uparrow\) H in
-bilateral hippocampus; scopolamine: \(\uparrow\) H; faster task:
+11 young) & 22 and 65 & MLW & 512 & 1.1 & \(\uparrow\) age: \(\uparrow\)
+H in bilateral hippocampus; scopolamine: \(\uparrow\) H; faster task:
 \(\uparrow\) H \\
 Wink et al.~(2008) \citep{winkMonofractalMultifractalDynamics2008} & 11
-& mean 35 \(\pm\) 10 & Wavelet & 136 & 1.1 & latency in fame decision
-task: \(\downarrow\) H \\
+& mean 35 \(\pm\) 10 & Wavelet & 136 & 1.1 & \(\uparrow\) latency in
+fame decision task: \(\downarrow\) H \\
 Xie et al.~(2024) \citep{xiePharmacoresistantTemporalLobe2024} & 70 & ?
 & Wavelet & 700 & 0.6 & pharmaco-resistant TLE: \(\downarrow\) H \\
 \end{longtable}
